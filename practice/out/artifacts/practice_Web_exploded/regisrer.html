@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>意见表</title>
+    <!-- 引入外部CSS文件 -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>意见表</h1>
+
+<div class="textarea-container">
+    <textarea placeholder="请在此处写下您的宝贵意见："></textarea>
+</div>
+
+<!-- 表单区域，无需 action，通过JS跳转 -->
+<form>
+    <div class="form-row">
+        <!-- (1) 复选框默认选择“电影” -->
+        <div class="col-checkbox">
+            <label><input type="checkbox" checked> 电影</label><br>
+            <label><input type="checkbox"> 音乐</label><br>
+            <label><input type="checkbox"> 美术</label>
+        </div>
+
+        <!-- (2) 单选按钮默认选择“男” -->
+        <div class="col-radio">
+            <label><input type="radio" name="gender" checked> 男</label><br>
+            <label><input type="radio" name="gender"> 女</label>
+        </div>
+
+        <!-- (3) 账号框内有“请输入姓名的提示” -->
+        <div class="col-input">
+            <span class="required-dot">●</span>帐号：<input type="text" id="account" placeholder="请输入姓名"><br>
+            <span class="required-dot">●</span>密码：<input type="password" id="password">
+        </div>
+    </div>
+
+    <!-- 底部按钮 -->
+    <div class="button-row">
+        <!-- 给发送按钮设置 id 和 type="button" 避免表单默认提交刷新页面 -->
+        <button type="button" id="sendBtn">发送</button>
+        <button type="reset">重置</button>
+        <button type="button">帮助</button>
+    </div>
+</form>
+
+<!-- 引入外部JavaScript文件 -->
+<script src="script.js"></script>
+</body>
+</html>
